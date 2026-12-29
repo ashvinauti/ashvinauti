@@ -26,7 +26,7 @@ These projects were designed by me and built with AI coding assistance.
 **Concepts:** OWASP Top 10, CVSS, secure coding, HTTP(S), DNS, TCP/IP, MITRE ATT&CK
 
 ## Certifications
-Microsoft Azure AI Fundamentals · Cisco Cybersecurity Essentials · NDG Linux Essentials · CEH (expired Jul 2025) · In progress: CompTIA Security+, HTB CDSA
+Microsoft Azure AI Fundamentals · Cisco Cybersecurity Essentials · NDG Linux Essentials · CEH (expired Jul 2025) · In progress: CompTIA Security+
 
 ## Contact
 [LinkedIn](https://linkedin.com/in/ashvinauti) · ashvinauti48@gmail.com
