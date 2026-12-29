@@ -1,7 +1,7 @@
 # Hi, I'm Ashvin Auti
 
-**Penetration Tester & Security Training Developer** at Sprytech Ltd · Hatfield, UK
-MSc Cyber Security with Advanced Research (Commendation), University of Hertfordshire · CEH
+**Penetration Tester (contract)** at Sprytech Ltd · Hatfield, UK
+MSc Cyber Security with Advanced Research (Commendation), University of Hertfordshire
 
 I work on application security: reviewing web applications, finding and validating vulnerabilities, and explaining fixes in plain terms to the engineers who own the code. I write Python tooling that makes security testing faster.
 
@@ -14,7 +14,7 @@ I work on application security: reviewing web applications, finding and validati
 | Project | What it does | Stack |
 |---|---|---|
 | [intelgraph_lite](https://github.com/ashvinauti/intelgraph_lite) | Threat intel and OSINT correlation tool. Looks up IPs, domains, URLs, hashes and CVEs across several sources and links the results in a knowledge graph with explainable scoring | Python 3.11, SQLite |
-| [digital-chain-of-custody](https://github.com/ashvinauti/digital-chain-of-custody) | Proof of concept for preserving digital evidence integrity through its chain of custody | Python, Flask, PostgreSQL |
+| [digital-chain-of-custody](https://github.com/ashvinauti/digital-chain-of-custody) | Proof of concept for tracking digital evidence, with role-based access, two-factor login and a signed audit log that exposes tampering ([sample certificate](https://github.com/ashvinauti/digital-chain-of-custody/blob/main/docs/sample-certificate.pdf)) | Python, Flask, PostgreSQL |
 | [AIPCS](https://github.com/ashvinauti/AIPCS) | Hands-on lab materials for security training courses | TypeScript |
 | Active Directory attack lab | Windows Server AD lab attacked from Parrot OS to practise enumeration, credential attacks and privilege escalation, with techniques tested against Microsoft Defender | Windows Server, AD, Parrot OS |
 
@@ -26,7 +26,7 @@ These projects were designed by me and built with AI coding assistance.
 **Concepts:** OWASP Top 10, CVSS, secure coding, HTTP(S), DNS, TCP/IP, MITRE ATT&CK
 
 ## Certifications
-CEH · Microsoft Azure AI Fundamentals · Cisco Cybersecurity Essentials · NDG Linux Essentials · 
+Microsoft Azure AI Fundamentals · Cisco Cybersecurity Essentials · NDG Linux Essentials · CEH (expired Dec 2025) · In progress: CompTIA Security+, HTB CDSA
 
 ## Contact
 [LinkedIn](https://linkedin.com/in/ashvinauti) · ashvinauti48@gmail.com
