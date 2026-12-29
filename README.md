@@ -16,7 +16,7 @@ I work on application security: reviewing web applications, finding and validati
 | [intelgraph_lite](https://github.com/ashvinauti/intelgraph_lite) | Threat intel and OSINT correlation tool. Looks up IPs, domains, URLs, hashes and CVEs across several sources and links the results in a knowledge graph with explainable scoring | Python 3.11, SQLite |
 | [digital-chain-of-custody](https://github.com/ashvinauti/digital-chain-of-custody) | Proof of concept for tracking digital evidence, with role-based access, two-factor login and a signed audit log that exposes tampering ([sample certificate](https://github.com/ashvinauti/digital-chain-of-custody/blob/main/docs/sample-certificate.pdf)) | Python, Flask, PostgreSQL |
 | [AIPCS](https://github.com/ashvinauti/AIPCS) | Hands-on lab materials for security training courses | TypeScript |
-| Active Directory attack lab | Windows Server AD lab attacked from Parrot OS to practise enumeration, credential attacks and privilege escalation, with techniques tested against Microsoft Defender | Windows Server, AD, Parrot OS |
+| Active Directory attack lab | Windows Server AD lab attacked from Kali Linux to practise enumeration, credential attacks and privilege escalation, with techniques tested against Microsoft Defender | Windows Server, AD, Kali Linux |
 
 These projects were designed by me and built with AI coding assistance.
 
