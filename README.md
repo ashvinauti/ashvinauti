@@ -1,14 +1,14 @@
 # Hi, I'm Ashvin Auti
 
-**Penetration Tester (contract)** at Sprytech Ltd · Hatfield, UK
+**Security Engineer (project-based)** at Sprytech Ltd, since September 2025 · Hatfield, UK
 MSc Cyber Security with Advanced Research (Commendation), University of Hertfordshire
 
 I work on application security: reviewing web applications, finding and validating vulnerabilities, and explaining fixes in plain terms to the engineers who own the code. I write Python tooling that makes security testing faster.
 
 ## What I do
-- **Application security reviews.** End-to-end testing of client web apps, from recon and enumeration to finding validation and risk triage, with Burp Suite and Nmap. Findings get CVSS scores and prioritised remediation guidance.
-- **Security automation.** Python and PowerShell tooling for lab setup, test execution and scenario validation, which cut test cycle time by about 30–40%.
-- **Security training.** Courses and hands-on labs on the OWASP Top 10, network attack techniques and exploitation chains, mapped to MITRE ATT&CK.
+- **Web application security testing (hackathon).** Validated 9 vulnerabilities across 2 web applications, 5 manually and 4 with Python automation I built. Each finding had a CVSS score and prioritised remediation guidance.
+- **Security automation.** Python and PowerShell tooling for lab setup, test execution and scenario validation.
+- **Security labs and training.** AWS-based virtual labs, a 33-page penetration testing lab manual, and courses on the OWASP Top 10, network attack techniques and exploitation chains, mapped to MITRE ATT&CK.
 
 ## Projects
 | Project | What it does | Stack |
